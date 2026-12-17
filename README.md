@@ -27,7 +27,7 @@ cd OSINT
 pip install -r requirements.txt
 
 # 4. Tool starten
-python main.py
+python osint.py
 
 ---
 
@@ -49,8 +49,7 @@ cd OSINT
 pip install -r requirements.txt
 
 # 4. Launch the tool
-python main.py
-
+python osint.py
 
 ---
 
@@ -72,7 +71,7 @@ cd OSINT
 pip install -r requirements.txt
 
 # 4. Lancer l'outil
-python main.py
+python osint.py
 
 
 ---
@@ -95,7 +94,7 @@ cd OSINT
 pip install -r requirements.txt
 
 # 4. Ejecutar la herramienta
-python main.py
+python osint.py
 
 
 
